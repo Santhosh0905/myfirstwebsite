@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Colorful Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1 id="greeting">Welcome!</h1>
+    <input type="text" id="nameInput" placeholder="Enter your name">
+    <button onclick="saveName()">Save</button>
+
+    <div class="module">
+      <h2>📝 To-Do List</h2>
+      <input type="text" id="taskInput" placeholder="New task">
+      <button onclick="addTask()">Add</button>
+      <ul id="taskList"></ul>
+    </div>
+
+    <div class="module">
+      <h2>🎨 Theme Switcher</h2>
+      <button onclick="switchTheme()">Switch Theme</button>
+    </div>
+
+    <div class="module">
+      <h2>⏰ Live Clock</h2>
+      <p id="clock"></p>
+    </div>
+
+    <div class="module">
+      <h2>💬 Quote of the Moment</h2>
+      <p id="quote">Click below for inspiration!</p>
+      <button onclick="newQuote()">New Quote</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

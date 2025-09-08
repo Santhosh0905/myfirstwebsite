@@ -1,0 +1,71 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fef6e4;
+  color: #001858;
+  transition: background-color 0.5s ease;
+}
+
+.container {
+  max-width: 600px;
+  margin: auto;
+  padding: 30px;
+  text-align: center;
+}
+
+input {
+  padding: 10px;
+  margin: 10px;
+  width: 80%;
+  border: 2px solid #f582ae;
+  border-radius: 5px;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #f582ae;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ffb3c6;
+}
+
+.module {
+  margin-top: 30px;
+  padding: 20px;
+  background-color: #d8e2dc;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ccc;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  background-color: #ffb3c6;
+  margin: 5px;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+/* Dark Theme */
+body.dark {
+  background-color: #001858;
+  color: #fef6e4;
+}
+
+body.dark .module {
+  background-color: #172c66;
+}
+
+body.dark button {
+  background-color: #fef6e4;
+  color: #001858;
+}
